@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101018">
+    <title>Modern Calculator — Shivam Rawat</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+<body>
+    <a class="back-link" href="index.html">← Back to portfolio</a>
+    <main class="calculator" aria-label="Calculator">
+        <div class="display">
+            <div id="previous" aria-live="polite"></div>
+            <input type="text" id="result" value="0" aria-label="Calculator display" readonly>
+        </div>
+        <div class="buttons">
+            <button class="clear" onclick="clearDisplay()">AC</button>
+            <button class="operator" onclick="deleteLast()">DEL</button>
+            <button class="operator" onclick="append('%')">%</button>
+            <button class="operator" onclick="append('/')">÷</button>
+            <button onclick="append('7')">7</button><button onclick="append('8')">8</button><button onclick="append('9')">9</button><button class="operator" onclick="append('*')">×</button>
+            <button onclick="append('4')">4</button><button onclick="append('5')">5</button><button onclick="append('6')">6</button><button class="operator" onclick="append('-')">−</button>
+            <button onclick="append('1')">1</button><button onclick="append('2')">2</button><button onclick="append('3')">3</button><button class="operator" onclick="append('+')">+</button>
+            <button onclick="append('00')">00</button><button onclick="append('0')">0</button><button onclick="append('.')">.</button><button class="equal" onclick="calculate()">=</button>
+        </div>
+    </main>
+    <script src="calculator.js"></script>
+</body>
+</html>

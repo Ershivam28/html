@@ -1,0 +1,30 @@
+SHIVAM RAWAT
+Aspiring Software Developer / Web Developer
+Lucknow, Uttar Pradesh, India
+
+PROFILE
+B.Tech student interested in software and web development. Enjoys learning
+through practical projects, exploring how things work, and improving through
+consistent practice.
+
+EDUCATION
+Degree: B.Tech
+Branch: Add your branch
+College / University: Add your college or university
+Academic year: Add your current academic year
+
+SKILLS
+Add confirmed skills in script.js before sharing this resume.
+
+PROJECTS
+Modern Calculator — HTML, CSS, JavaScript
+An existing workspace project. Open calculator.html to try it.
+
+Add your other projects and real project links before sharing.
+
+CONTACT
+Email: shivamrawat
+GitHub: Add your profile URL in script.js
+LinkedIn: Add your profile URL in script.js
+
+Update the clearly labeled fields in this file and script.js before sharing.
