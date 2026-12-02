@@ -91,8 +91,19 @@ const projects = [
       "An ID card generator that allows users to enter information and create a digital identity card.",
     technologies: "HTML • CSS • JavaScript • Bootstrap",
     link: "https://ershivam28.github.io/ID-CARD-GENERATOR/"
+  },
+
+  {
+     number: "05",
+    title: "calculator",
+    category: "Web Application",
+    description:
+      "A simple and interactive calculator for basic mathematical operations",
+    technologies: "HTML • CSS • JavaScript • Bootstrap",
+    link: "https://ershivam28.github.io/html/calculator.html"
   }
-];
+
+  ];
 
 
 // ==========================================
